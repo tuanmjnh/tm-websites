@@ -9,7 +9,7 @@
     "@tm/nuxt-layer-core": "workspace:*",
     "@tm/nuxt-layer-api-base": "workspace:*",
     "@tm/nuxt-layer-config-base": "workspace:*",
-    "@tuanmjnh/tm-ui": "git+https://github.com/tuanmjnh/tm-platform.git#af5c29e9416cf0b9a4bed1cee4aac28486d30c68&path:/packages/tm-ui",
+    "@tuanmjnh/tm-ui": "git+https://github.com/tuanmjnh/tm-platform.git#029d93dc5e4d9b8737e8ea05e8763bfaee7a19bb&path:/packages/tm-ui",
     "zod": "^4.6.7"
   }
 }
